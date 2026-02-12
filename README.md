@@ -25,4 +25,4 @@ How to run (Windows / Linux / macOS):
 Notes:
 - Upload plain .txt files. The app computes pairwise TF-IDF cosine similarity and shows a similarity table and heatmap.
 - Use the benchmark button to compare CPU vs GPU time (if CUDA is available).
-# GPU_based-plagiarism--Detection-and-monitoring
+
